@@ -1,0 +1,73 @@
+.root {
+    -fx-background-color: #100819;
+    -fx-font-family: "Segoe UI";
+}
+
+.panel {
+    -fx-background-color: #21102F;
+    -fx-background-radius: 22px;
+    -fx-padding: 32px;
+    -fx-border-color: #4C2670;
+    -fx-border-radius: 22px;
+}
+
+.titulo {
+    -fx-text-fill: #F8F0FF;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #C9A7F5;
+    -fx-font-size: 13px;
+}
+
+.label {
+    -fx-text-fill: #E8D8F8;
+}
+
+.text-field,
+.password-field {
+    -fx-background-color: #180D24;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #A895BC;
+    -fx-border-color: #593477;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 11px;
+}
+
+.button {
+    -fx-background-color: #7C3AED;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-padding: 11px 18px;
+    -fx-cursor: hand;
+}
+
+.boton-secundario {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D8B4FE;
+    -fx-border-color: #8B5CF6;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #39204F;
+    -fx-border-color: #C084FC;
+}
+
+.boton-malo {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ff2f05;
+    -fx-border-color: #f72044;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+}
+
+.boton-malo:hover {
+    -fx-background-color: #4f2220;
+    -fx-border-color: #fc8e84;
+}

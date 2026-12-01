@@ -1,0 +1,21 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Clase BaseDeDatosUsuariosController - Javadoc</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 24px; color: #222; line-height: 1.5; }
+h1 { color: #1b365d; } h2 { color: #2c5282; margin-top: 20px; }
+pre { background: #edf2f7; padding: 10px; border-radius: 4px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #cbd5e0; padding: 8px 12px; text-align: left; }
+th { background-color: #edf2f7; }
+</style></head>
+<body>
+<p><a href="index.html">&larr; Volver al índice del paquete</a></p>
+<h1>Clase BaseDeDatosUsuariosController</h1>
+<pre>public class BaseDeDatosUsuariosController implements javafx.fxml.Initializable</pre>
+<p>Controlador de la vista BaseDeDatosUsuarios.fxml. Permite configurar, validar y probar la conexión hacia el servidor MySQL externo sin necesidad de editar el código fuente del componente distribuido.</p>
+<p><strong>Autor:</strong> Tomás</p>
+<h2>Campos</h2><table><tr><th>Modificador y Tipo</th><th>Descripción</th></tr><tr><td><code>private final Preferences preferencias</code></td><td>Almacenamiento persistente de las preferencias de conexión MySQL.</td></tr></table>
+<h2>Métodos</h2>
+<table><tr><th>Firma</th><th>Descripción</th></tr><tr><td><code>public void initialize(URL url, ResourceBundle rb)</code></td><td>Carga la configuración guardada al inicializar la vista.</td></tr><tr><td><code>private void guardarConfiguracion()</code></td><td>Valida y persiste los parámetros de conexión MySQL en Preferences.</td></tr><tr><td><code>private void probarConexion()</code></td><td>Comprueba la conectividad JDBC con los datos introducidos.</td></tr><tr><td><code>private boolean esIdentificadorValido(String valor)</code></td><td>Verifica mediante expresión regular que los identificadores SQL sean válidos.</td></tr></table>
+</body></html>

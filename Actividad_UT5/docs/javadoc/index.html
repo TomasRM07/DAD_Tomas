@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Documentación Javadoc - ut01_loginregister</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 24px; color: #222; line-height: 1.5; }
+h1 { color: #1b365d; border-bottom: 2px solid #1b365d; padding-bottom: 6px; }
+h2 { color: #2c5282; margin-top: 24px; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #cbd5e0; padding: 8px 12px; text-align: left; }
+th { background-color: #edf2f7; }
+code { background: #f7fafc; padding: 2px 5px; border-radius: 3px; font-family: Consolas, monospace; }
+</style>
+</head>
+<body>
+<h1>Paquete <code>ut01_loginregister</code> — Documentación Técnica Javadoc</h1>
+<p><strong>Autor:</strong> Tomás</p>
+<p>Componente visual JavaFX reutilizable para la autenticación de usuarios contra servidor MySQL local o remoto y configuración externa de conexión.</p>
+
+<h2>Resumen de Clases e Interfaces</h2>
+<table>
+  <tr><th>Clase / Interfaz</th><th>Descripción</th></tr>
+  <tr><td><a href="Main.html"><code>Main</code></a></td><td>Clase principal JavaFX que gestiona las vistas de login y configuración de BD, exponiendo los métodos públicos de integración.</td></tr>
+  <tr><td><a href="LoginListener.html"><code>LoginListener</code></a></td><td>Interfaz funcional pública que notifica a clases externas cuando el usuario resulta validado.</td></tr>
+  <tr><td><a href="LoginController.html"><code>LoginController</code></a></td><td>Controlador de <code>Login.fxml</code> que valida credenciales frente a MySQL.</td></tr>
+  <tr><td><a href="BaseDeDatosUsuariosController.html"><code>BaseDeDatosUsuariosController</code></a></td><td>Controlador de <code>BaseDeDatosUsuarios.fxml</code> para configurar y probar la conexión MySQL sin editar el código fuente.</td></tr>
+  <tr><td><a href="Conexion.html"><code>Conexion</code></a></td><td>Gestiona la apertura de conexiones JDBC mediante los parámetros guardados en <code>Preferences</code>.</td></tr>
+  <tr><td><a href="Launcher.html"><code>Launcher</code></a></td><td>Punto de entrada auxiliar para ejecución empaquetada en JAR.</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Clase Main - Javadoc</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 24px; color: #222; line-height: 1.5; }
+h1 { color: #1b365d; } h2 { color: #2c5282; margin-top: 20px; }
+pre { background: #edf2f7; padding: 10px; border-radius: 4px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #cbd5e0; padding: 8px 12px; text-align: left; }
+th { background-color: #edf2f7; }
+</style></head>
+<body>
+<p><a href="index.html">&larr; Volver al índice del paquete</a></p>
+<h1>Clase Main</h1>
+<pre>public class Main extends javafx.application.Application</pre>
+<p>Clase principal del componente visual JavaFX de login de usuarios. Gestiona la carga de las vistas FXML de acceso y configuración de base de datos, exponiendo métodos públicos para su integración en aplicaciones externas.</p>
+<p><strong>Autor:</strong> Tomás</p>
+<h2>Campos</h2><table><tr><th>Modificador y Tipo</th><th>Descripción</th></tr><tr><td><code>private static Stage escenarioPrincipal</code></td><td>Escenario principal sobre el que se renderizan las vistas del componente.</td></tr><tr><td><code>private static LoginListener loginListener</code></td><td>Listener que notifica a la clase externa cuando el usuario resulta validado.</td></tr></table>
+<h2>Métodos</h2>
+<table><tr><th>Firma</th><th>Descripción</th></tr><tr><td><code>public static void mostrarLogin(Stage stage, LoginListener listener)</code></td><td>Inicia el componente de login en el escenario indicado y registra el listener público que permite comprobar si el usuario resulta validado.</td></tr><tr><td><code>public static void mostrarLogin()</code></td><td>Carga y muestra la vista de inicio de sesión (Login.fxml) en el escenario principal.</td></tr><tr><td><code>public static void mostrarConfiguracionBD()</code></td><td>Cambia la escena actual a la vista de configuración de base de datos MySQL (BaseDeDatosUsuarios.fxml).</td></tr><tr><td><code>public static Stage getStage()</code></td><td>Devuelve el escenario principal gestionado actualmente por el componente.</td></tr><tr><td><code>public void start(Stage stage)</code></td><td>Punto de entrada del ciclo de vida de JavaFX.</td></tr><tr><td><code>public static void main(String[] args)</code></td><td>Método de entrada cuando el componente se ejecuta de forma autónoma.</td></tr></table>
+</body></html>

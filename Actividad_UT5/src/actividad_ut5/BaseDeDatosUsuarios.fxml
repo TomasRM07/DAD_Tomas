@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox alignment="CENTER"
+      spacing="13.0"
+      styleClass="root"
+      stylesheets="@style.css"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ut01_loginregister.BaseDeDatosUsuariosController">
+
+    <padding>
+        <Insets top="25.0" right="40.0"
+                bottom="25.0" left="40.0"/>
+    </padding>
+
+    <Label text="Configuración"
+           styleClass="titulo"/>
+
+    <TextField fx:id="txtUsuarioBD"
+               promptText="Usuario de MySQL"
+               maxWidth="340.0"/>
+
+    <PasswordField fx:id="txtPasswordBD"
+                   promptText="Contraseña de MySQL"
+                   maxWidth="340.0"/>
+
+    <TextField fx:id="txtNombreBD"
+               promptText="Nombre de la base de datos"
+               maxWidth="340.0"/>
+
+    <TextField fx:id="txtTabla"
+               promptText="Nombre de la tabla"
+               maxWidth="340.0"/>
+
+    <TextField fx:id="txtCampoUsuario"
+               promptText="Campo usuario"
+               maxWidth="340.0"/>
+
+    <TextField fx:id="txtCampoPassword"
+               promptText="Campo contraseña"
+               maxWidth="340.0"/>
+
+    <Button text="Guardar configuración"
+            onAction="#guardarConfiguracion"
+            maxWidth="340.0"
+            prefHeight="40.0"/>
+
+    <Button text="Probar conexión"
+            onAction="#probarConexion"
+            maxWidth="340.0"
+            prefHeight="38.0"
+            styleClass="boton-secundario"/>
+    
+    <Button text="Volver al login"
+            onAction="#mostrarLogin"
+            maxWidth="340.0"
+            prefHeight="38.0"
+            styleClass="boton-malo"/>
+</VBox>

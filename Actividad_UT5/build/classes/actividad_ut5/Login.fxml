@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      prefHeight="420.0"
+      prefWidth="520.0"
+      spacing="16.0"
+      styleClass="root"
+      stylesheets="@style.css"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ut01_loginregister.LoginController">
+
+    <padding>
+        <Insets bottom="30.0"
+                left="45.0"
+                right="45.0"
+                top="30.0"/>
+    </padding>
+
+    <Label text="BIENVENIDO"
+           styleClass="titulo"/>
+
+    <Label text="Inicia sesión para continuar"
+           styleClass="subtitulo"/>
+
+    <TextField fx:id="txtUsuario"
+               maxWidth="320.0"
+               promptText="Nombre de usuario"/>
+
+    <PasswordField fx:id="txtPassword"
+                   maxWidth="320.0"
+                   promptText="Contraseña"/>
+
+    <Button text="Iniciar sesión"
+            onAction="#iniciarSesion"
+            maxWidth="320.0"
+            prefHeight="42.0"/>
+            
+    <Button text="Configurar base de datos"
+        onAction="#abrirConfiguracionBD"
+        maxWidth="320.0"
+        prefHeight="38.0"
+        styleClass="boton-secundario"/>
+    
+</VBox>
